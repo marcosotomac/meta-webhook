@@ -224,8 +224,8 @@ app.get('/', (_req, res) => {
           <h2>Qué revisa Meta</h2>
           <p>Que exista una experiencia funcional, con finalidad concreta, sin pedir datos innecesarios y con una política pública accesible.</p>
           <ul>
-            <li>Verificación del webhook con `hub.challenge`.</li>
-            <li>Recepción de eventos `POST`.</li>
+            <li>Verificación del webhook con hub.challenge.</li>
+            <li>Recepción de eventos POST.</li>
             <li>Política de privacidad y uso responsable.</li>
           </ul>
         </div>
